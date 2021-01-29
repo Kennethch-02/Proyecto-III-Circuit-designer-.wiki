@@ -2,9 +2,6 @@
 Los grafos son una composición de un conjunto de objetos llamados nodos los cuales se relacionan con otros nodos, todo a través de conexiones llamadas aristas. Los grafos son muy útiles en el estudio de relaciones que pueden existir entre unidades que interactúan con otras. Los grafos en su totalidad son un par ordenado de vértices y aristas, donde los vértices normalmente son finitos. Existen diferentes tipos de grafos entre ellos los grafos dirigidos y grafos no dirigidos.
 ## Grafo no dirigido
 Los grafos no dirigidos son aquellos que constan de un conjunto de vértices que están relacionados o conectados a un conjunto de aristas de forma no direccional. Es decir, una arista puede indistintamente recorrerse desde cualquiera de sus puntos y en cualquier dirección.
-# Dijkstra
-Dijkstra es un algoritmo que permite calcular la ruta mas corta de un nodo, el cual es a elección propia, hasta todos los demás nodos del grafo. Se dice que trabaja por etapas, y toma en cada etapa la mejor solución sin considerar consecuencias futuras. De la misma manera se puede mejorar la ruta optima si en una etapa futura surge una mejor solución.
-
 # Algoritmos de ordenamiento
 Como su nombre lo dice es un algoritmo el cual nos permite ordenar información de una manera especial o especifica, basándose en un criterio de ordenamiento.
 ## Merge Sort
