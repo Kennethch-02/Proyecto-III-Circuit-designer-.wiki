@@ -1,1 +1,1 @@
-Completar
+![](https://github.com/Kennethch-02/Proyecto-III-Circuit-designer-/blob/master/Diagram%20(1).png)
